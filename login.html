@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSTARC - Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #0f172a; color: #e5e7eb; }
+    .container { max-width: 2100px; margin: 10 auto; padding: 50px; }
+    .card { background:#0b1220; color:#e5e7eb; border:1px solid #1f2937; border-radius:16px; padding:40px; box-shadow: 0 10px 30px rgba(0,0,0,.25); text-align: center; max-width: 400px; margin: 40px auto; }
+    .card h1 { margin:0 0 30px; font-size:2.5rem; color:#fff; }
+    
+    .login-form input {
+      width: 100%;
+      padding: 12px 16px;
+      margin: 10px 0;
+      border: 1px solid #374151;
+      border-radius: 8px;
+      box-sizing: border-box;
+      background: #111827;
+      color: #e5e7eb;
+      font-size: 14px;
+    }
+    
+    .login-form input:focus {
+      outline: none;
+      border-color: #22c55e;
+    }
+    
+    .login-button {
+      width: 100%;
+      padding: 12px 18px;
+      background: #22c55e;
+      color: #0b1220;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 10px;
+    }
+    
+    .login-button:hover {
+      background: #16a34a;
+    }
+    
+    .login-link {
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #9ca3af;
+    }
+    
+    .login-link a {
+      color: #22c55e;
+      text-decoration: none;
+    }
+    
+    .login-link a:hover {
+      text-decoration: underline;
+    }
+
+    .navbar, .footer { background:#0b1220; color:#e5e7eb; border-color:#1f2937; }
+    .navbar { display:flex; align-items:center; justify-content:space-between; padding:14px 18px; border-bottom:1px solid #1f2937; position:sticky; top:0; z-index:10; }
+    .navbar-brand { font-weight:700; letter-spacing:.5px; }
+    .nav-links a { color:#cbd5e1; text-decoration:none; margin-left:14px; padding:8px 10px; border-radius:8px; }
+    .nav-links a.active, .nav-links a:hover { background:#111827; color:#fff; }
+
+    .footer { margin-top:40px; padding:16px; text-align:center; border-top:1px solid #1f2937; border-radius:12px; }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="navbar-brand">JSTARC</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="login.html" class="nav-link active">Login</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card animate-on-scroll">
+      <h1 class="animate-on-scroll slide-in-left">Member Login</h1>
+      <form class="login-form animate-on-scroll slide-up">
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="login-button">Login</button>
+      </form>
+      <div class="login-link">
+        Don't have an account? <a href="#">Join us</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 JSTARC rights reserved.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

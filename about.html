@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JSTARC Taekwondo Academy – About</title>
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Reuse your existing stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #0f172a; color: #e5e7eb; }
+    .hero { display:flex; align-items:center; justify-content:center; text-align:center; padding:64px 16px; background:linear-gradient(135deg,#0f172a 0%, #111827 60%); color:#fff; border-radius:16px; margin-bottom: 40px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 12px; letter-spacing: .3px; }
+    .hero p { max-width: 900px; margin: 0 auto; opacity:.95; line-height:1.7; }
+
+    .container { max-width: 2100px; margin: 10 auto; padding: 50px; }
+
+    .section { padding: 40px 16px; }
+
+    .grid { display:grid; gap:20px; }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+    .card { background:#0b1220; color:#e5e7eb; border:1px solid #1f2937; border-radius:16px; padding:20px; box-shadow: 0 10px 30px rgba(0,0,0,.25); cursor:pointer; }
+    .card h3 { margin:0 0 8px; font-size:18px; color:#fff; }
+    .muted { color:#9ca3af; }
+
+    .list { margin: 12px 0 0 18px; }
+    .list li { margin: 6px 0; }
+
+    .badge { display:inline-block; padding:6px 10px; border-radius:999px; border:1px solid #374151; background:#0b1220; color:#d1d5db; font-size:12px; }
+
+    .cta { display:flex; gap:12px; justify-content:center; margin-top:22px; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:10px; border:1px solid #374151; text-decoration:none; font-weight:600; }
+    .btn-primary { background:#22c55e; color:#0b1220; border-color:#16a34a; }
+    .btn-ghost { background:transparent; color:#e5e7eb; }
+
+    .navbar, .footer { background:#0b1220; color:#e5e7eb; border-color:#1f2937; }
+    .navbar { display:flex; align-items:center; justify-content:space-between; padding:14px 18px; border-bottom:1px solid #1f2937; position:sticky; top:0; z-index:10; }
+    .navbar-brand { font-weight:700; letter-spacing:.5px; }
+    .nav-links a { color:#cbd5e1; text-decoration:none; margin-left:14px; padding:8px 10px; border-radius:8px; }
+    .nav-links a.active, .nav-links a:hover { background:#111827; color:#fff; }
+
+    .footer { margin-top:40px; padding:16px; text-align:center; border-top:1px solid #1f2937; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <div class="navbar">
+    <div class="navbar-brand">JSTARC</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="login.html" class="nav-link">Login</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Hero / Intro -->
+    <section class="hero reveal animate-on-scroll" aria-labelledby="aboutTitle">
+        <div class="animate-on-scroll slide-in-left">
+          <h1 id="aboutTitle">About JSTARC Taekwondo Academy – Bangalore</h1>
+        <p>
+          At <strong>JSTARC Taekwondo Academy</strong>, we build martial artists who embody discipline, respect, and excellence—on and off the mat.
+          Our professional coaches blend traditional Taekwondo values with modern sports science to help beginners and competitive athletes thrive.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="contact.html">Join a Trial Class</a>
+          <a class="btn btn-ghost" href="login.html">Member Login</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specializations -->
+    <section class="section reveal animate-on-scroll" aria-labelledby="specTitle">
+        <h2 id="specTitle" class="animate-on-scroll slide-in-left">Our Specializations</h2>
+      <div class="grid grid-3 animate-on-scroll slide-up" style="margin-top:16px;">
+        
+        <!-- Updated clickable cards with links -->
+        <article class="card clickable" aria-labelledby="poomsaeTitle" onclick="window.location.href='poomsae.html'">
+          <h3 id="poomsaeTitle">Poomsae (Forms)</h3>
+          <p class="muted">Precision training in traditional & modern forms with emphasis on posture, rhythm, balance, and breath control.</p>
+          <ul class="list">
+            <li>Technical accuracy & timing</li>
+            <li>Strength, flexibility & core control</li>
+            <li>Competition-focused coaching</li>
+          </ul>
+        </article>
+
+        <article class="card clickable" aria-labelledby="kyorugiTitle" onclick="window.location.href='kyorugi.html'">
+          <h3 id="kyorugiTitle">Kyorugi (Sparring)</h3>
+          <p class="muted">Olympic-style sparring focusing on footwork, timing, ring strategy, and safe contact under World Taekwondo rules.</p>
+          <ul class="list">
+            <li>Speed, agility & reaction drills</li>
+            <li>Electronic scoring familiarization</li>
+            <li>State, national & international prep</li>
+          </ul>
+        </article>
+
+        <article class="card clickable" aria-labelledby="freestyleTitle" onclick="window.location.href='freestyle.html'">
+          <h3 id="freestyleTitle">Freestyle Poomsae</h3>
+          <p class="muted">Dynamic routines combining Taekwondo with acrobatics, musicality, and creative expression for stage and competition.</p>
+          <ul class="list">
+            <li>Choreography & performance presence</li>
+            <li>Jump kicks & acrobatic progressions</li>
+            <li>Music timing & scoring criteria</li>
+          </ul>
+        </article>
+
+        <article class="card clickable" aria-labelledby="demoTitle" onclick="window.location.href='demonstration.html'">
+          <h3 id="demoTitle">Demonstration Teams</h3>
+          <p class="muted">High-energy showcases featuring synchronized breaking, advanced kicks, and team formations that inspire audiences.</p>
+          <ul class="list">
+            <li>Board breaking & precision timing</li>
+            <li>Team coordination & safety</li>
+            <li>Event-ready, crowd-pleasing routines</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Coaching Philosophy / Values -->
+    <section class="section reveal animate-on-scroll" aria-labelledby="valuesTitle">
+      <h2 id="valuesTitle" class="animate-on-scroll slide-in-left">Our Coaching Philosophy</h2>
+      <div class="grid grid-3 animate-on-scroll slide-up" style="margin-top:16px;">
+        <div class="card">
+          <h3>Holistic Development</h3>
+          <p class="muted">We train the body and mind—building confidence, focus, and respect alongside athletic skill.</p>
+        </div>
+        <div class="card">
+          <h3>Structured for All Ages</h3>
+          <p class="muted">Age-appropriate programs for kids, teens, and adults—from first steps to elite competition.</p>
+        </div>
+        <div class="card">
+          <h3>Competition Ready</h3>
+          <p class="muted">Guidance for district, state, national, and international events with evidence-based training cycles.</p>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- Callout -->
+    <section class="section reveal animate-on-scroll" aria-labelledby="calloutTitle" style="text-align:center;">
+      <h2 id="calloutTitle" class="animate-on-scroll slide-in-left">Ready to Begin Your Journey?</h2>
+      <p class="muted animate-on-scroll slide-up">Start with a free trial class or speak with our coaches to find the right program for you.</p>
+      <div class="cta animate-on-scroll slide-up">
+        <a class="btn btn-primary" href="contact.html">Book a Trial</a>
+        <a class="btn btn-ghost" href="index.html">Explore Home</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 JSTARC Taekwondo Academy. All rights reserved.</p>
+  </footer>
+  
+  <script>
+  // Function to reveal elements on scroll
+  function revealOnScroll() {
+    const sections = document.querySelectorAll(".reveal");
+    const animatedElements = document.querySelectorAll(".animate-on-scroll");
+    
+    const triggerBottom = window.innerHeight * 0.8;
+    
+    sections.forEach(section => {
+      const sectionTop = section.getBoundingClientRect().top;
+      if (sectionTop < triggerBottom) {
+        section.classList.add("visible");
+      }
+    });
+    
+    animatedElements.forEach(element => {
+      const elementTop = element.getBoundingClientRect().top;
+      if (elementTop < triggerBottom) {
+        element.classList.add("visible");
+      }
+    });
+  }
+  
+  // Check elements on initial load and scroll
+  window.addEventListener("scroll", revealOnScroll);
+  window.addEventListener("load", revealOnScroll);
+  </script>
+</body>
+</html>

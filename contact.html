@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSTARC - Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #0f172a; color: #e5e7eb; }
+    .hero { display:flex; align-items:center; justify-content:center; text-align:center; padding:64px 16px; background:linear-gradient(135deg,#0f172a 0%, #111827 60%); color:#fff; border-radius:16px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 12px; letter-spacing: .3px; }
+    .hero p { max-width: 900px; margin: 0 auto; opacity:.95; line-height:1.7; }
+
+    .container { max-width: 2100px; margin: 10 auto; padding: 50px; }
+    .card { background:#0b1220; color:#e5e7eb; border:1px solid #1f2937; border-radius:16px; padding:40px; box-shadow: 0 10px 30px rgba(0,0,0,.25); text-align: center; }
+    .card h1 { margin:0 0 20px; font-size:2.5rem; color:#fff; }
+    .card p { color:#9ca3af; font-size: 1.1rem; line-height: 1.7; }
+    .card a { color:#22c55e; text-decoration: none; }
+    .card a:hover { text-decoration: underline; }
+
+    .navbar, .footer { background:#0b1220; color:#e5e7eb; border-color:#1f2937; }
+    .navbar { display:flex; align-items:center; justify-content:space-between; padding:14px 18px; border-bottom:1px solid #1f2937; position:sticky; top:0; z-index:10; }
+    .navbar-brand { font-weight:700; letter-spacing:.5px; }
+    .nav-links a { color:#cbd5e1; text-decoration:none; margin-left:14px; padding:8px 10px; border-radius:8px; }
+    .nav-links a.active, .nav-links a:hover { background:#111827; color:#fff; }
+
+    .footer { margin-top:40px; padding:16px; text-align:center; border-top:1px solid #1f2937; border-radius:12px; }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="navbar-brand">JSTARC</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+      <a href="login.html" class="nav-link">Login</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card animate-on-scroll">
+      <h1 class="animate-on-scroll slide-in-left">Contact Us</h1>
+      <p class="animate-on-scroll slide-up">
+        You can reach out to us at 
+        <a href="mailto:info@taekwondo-dojo.com">info@taekwondo-dojo.com</a>. 
+        We look forward to hearing from you!
+      </p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 JSTARC rights reserved.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
